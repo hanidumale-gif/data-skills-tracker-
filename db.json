@@ -1,0 +1,154 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Power BI: From Zero to Dashboard",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+      "level": "PRO",
+      "category": "Power BI",
+      "description": "Build stunning interactive dashboards with Power BI. Cover data modeling, DAX formulas, Power Query, and advanced visualization techniques for business intelligence.",
+      "instructor": "Ahmed Xasan",
+      "instructorAvatar": "https://randomuser.me/api/portraits/men/32.jpg",
+      "duration": "18 hours",
+      "students": 3210,
+      "rating": 4.9,
+      "reviews": 245,
+      "tags": [
+        "Power BI",
+        "DAX",
+        "Business Intelligence"
+      ],
+      "modules": [
+        "Getting Started",
+        "Data Modeling",
+        "DAX Basics",
+        "Advanced DAX",
+        "Visualizations",
+        "Publishing"
+      ],
+      "relatedIds": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "title": "SPSS for Statistical Research",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+      "level": "FREE",
+      "category": "SPSS",
+      "description": "Complete guide to SPSS for academic and professional research. Learn descriptive stats, hypothesis testing, regression, ANOVA, and how to interpret and report results.",
+      "instructor": "Hani Ismaaciil",
+      "instructorAvatar": "https://randomuser.me/api/portraits/women/68.jpg",
+      "duration": "10 hours",
+      "students": 2890,
+      "rating": 4.7,
+      "reviews": 198,
+      "tags": [
+        "SPSS",
+        "Statistics",
+        "Research"
+      ],
+      "modules": [
+        "SPSS Interface",
+        "Descriptive Statistics",
+        "T-Tests",
+        "ANOVA",
+        "Regression",
+        "Report Writing"
+      ],
+      "relatedIds": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Python for Data Science Bootcamp",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
+      "level": "PRO",
+      "category": "Python",
+      "description": "Comprehensive Python data science course covering Pandas, NumPy, Matplotlib, Seaborn, and scikit-learn. Build real projects from data cleaning to machine learning.",
+      "instructor": "Amina Aadan",
+      "instructorAvatar": "https://randomuser.me/api/portraits/women/75.jpg",
+      "duration": "24 hours",
+      "students": 6540,
+      "rating": 4.9,
+      "reviews": 520,
+      "tags": [
+        "Python",
+        "Pandas",
+        "Machine Learning"
+      ],
+      "modules": [
+        "Python Basics",
+        "NumPy",
+        "Pandas",
+        "Visualization",
+        "Stats",
+        "ML Intro"
+      ],
+      "relatedIds": [
+        1,
+        2
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Maxamed Xasan",
+      "email": "admin@dataskills.io",
+      "password": "admin123",
+      "role": "admin",
+      "avatar": "https://randomuser.me/api/portraits/men/1.jpg",
+      "bio": "Platform administrator and senior data scientist.",
+      "joinDate": "2023-01-01",
+      "enrolledCourses": [
+        1,
+        2,
+        3
+      ],
+      "progress": {
+        "1": 100,
+        "2": 85,
+        "3": 90
+      }
+    },
+    {
+      "id": 2,
+      "name": "Hani Dumale",
+      "email": "hanidumale@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "avatar": "https://randomuser.me/api/portraits/women/5.jpg",
+      "bio": "Data analyst passionate about visualization.",
+      "joinDate": "2023-06-15",
+      "enrolledCourses": [
+        1,
+        3
+      ],
+      "progress": {
+        "1": 75,
+        "3": 50
+      }
+    },
+    {
+      "id": 3,
+      "name": "Cabdi Kimani",
+      "email": "cabdi@example.com",
+      "password": "cabdi123",
+      "role": "user",
+      "avatar": "https://randomuser.me/api/portraits/men/15.jpg",
+      "bio": "Business intelligence consultant.",
+      "joinDate": "2023-09-20",
+      "enrolledCourses": [
+        2
+      ],
+      "progress": {
+        "2": 60
+      }
+    }
+  ],
+  "contacts": []
+}
